@@ -2,7 +2,6 @@ Helm MOD UI
 
 Author: popololo46
 Source: https://github.com/popololo46/modgui (helm_modgui.lv2)
-Distributed by the pi-Stomp project with permission.
 
 modgui/utils/dropdown-white.png is from the MOD SDK (GPL-3.0):
 https://github.com/mod-audio/mod-sdk

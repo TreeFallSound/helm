@@ -16,7 +16,7 @@
 
 #include "helm_plugin.h"
 #include "helm_common.h"
-#include "helm_editor.h"
+#include "synth_gui_interface.h"
 #include "load_save.h"
 
 #define PITCH_WHEEL_RESOLUTION 0x3fff
@@ -44,9 +44,6 @@ HelmPlugin::~HelmPlugin() {
 }
 
 SynthGuiInterface* HelmPlugin::getGuiInterface() {
-  AudioProcessorEditor* editor = getActiveEditor();
-  if (editor)
-    return dynamic_cast<SynthGuiInterface*>(editor);
   return nullptr;
 }
 
@@ -187,11 +184,11 @@ void HelmPlugin::processBlock(AudioSampleBuffer& buffer, MidiBuffer& midi_messag
 }
 
 bool HelmPlugin::hasEditor() const {
-  return true;
+  return false;
 }
 
 AudioProcessorEditor* HelmPlugin::createEditor() {
-  return new HelmEditor(*this);
+  return nullptr;
 }
 
 void HelmPlugin::parameterChanged(std::string name, mopo::mopo_float value) {

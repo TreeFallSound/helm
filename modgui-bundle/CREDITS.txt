@@ -4,9 +4,5 @@ Author: popololo46
 Source: https://github.com/popololo46/modgui (helm_modgui.lv2)
 Distributed by the pi-Stomp project with permission.
 
-modgui/pedals/boxy-small/tribal2.png, modgui/pedals/footswitch.png and
-modgui/utils/dropdown-white.png are from the MOD SDK (GPL-3.0):
+modgui/utils/dropdown-white.png is from the MOD SDK (GPL-3.0):
 https://github.com/mod-audio/mod-sdk
-
-modgui/knobs/rolet.png and modgui/knobs/slider-serial-supercapo.png also
-appear in MOD's TAL NoiseMaker and SuperCapo plugin interfaces.
